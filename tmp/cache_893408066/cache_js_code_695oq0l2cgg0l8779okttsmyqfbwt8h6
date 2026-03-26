@@ -1,0 +1,1 @@
+"{\"blocks\\\/listing_details_seller.tpl\":[\"<script>\\n\\t\\n\\t$(document).ready(function(){\\n\\t\\t$('a.login').flModal({\\n\\t\\t\\tcaption: '',\\n\\t\\t\\tsource: '#login_modal_source',\\n\\t\\t\\twidth: 'auto',\\n\\t\\t\\theight: 'auto'\\n\\t\\t});\\n\\t});\\n\\t\\n\\t<\\\/script>\"]}"
